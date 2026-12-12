@@ -6,3 +6,5 @@ pymupdf
 sentence_transformers
 fiass
 chromadb
+langchain-groq
+python-dotenv
